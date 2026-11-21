@@ -1,0 +1,928 @@
+{
+  "reference": "../developer-dashboard.pdf",
+  "pageCount": 115,
+  "reviewedPages": 115,
+  "visualAcceptance": "Exact pixel parity is not certified; browser host unavailable for complete automated screenshot comparison.",
+  "pages": [
+    {
+      "page": 1,
+      "route": "/dashboard",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 2,
+      "route": "/assistant",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 3,
+      "route": "/assistant/folders",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 4,
+      "route": "/assistant/folders/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 5,
+      "route": "/assistant/investigations",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 6,
+      "route": "/assistant/investigations/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 7,
+      "route": "/assistant/actions",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 8,
+      "route": "/assistant/brain",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 9,
+      "route": "/assistant/history",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 10,
+      "route": "/learn",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 11,
+      "route": "/learn/knowledge",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 12,
+      "route": "/learn/knowledge/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 13,
+      "route": "/learn/courses",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 14,
+      "route": "/learn/courses/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 15,
+      "route": "/learn/courses/:id/player",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 16,
+      "route": "/learn/courses/:id/quiz",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 17,
+      "route": "/learn/courses/:id/complete",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 18,
+      "route": "/learn/progress",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 19,
+      "route": "/learn/help",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 20,
+      "route": "/learn/help/articles",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 21,
+      "route": "/learn/help/articles/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 22,
+      "route": "/learn/help/requests",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 23,
+      "route": "/tasks",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 24,
+      "route": "/tasks/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 25,
+      "route": "/tasks/new",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 26,
+      "route": "/inbox",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 27,
+      "route": "/inbox/email",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 28,
+      "route": "/calendar",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 29,
+      "route": "/calendar",
+      "state": "Ask Kora modal",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 30,
+      "route": "/calendar",
+      "state": "Universal plus menu",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 31,
+      "route": "/calendar",
+      "state": "Kora chat panel",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 32,
+      "route": "/workflows",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 33,
+      "route": "/workflows/activity",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 34,
+      "route": "/workflows/request_production",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 35,
+      "route": "/workflows/request_production?run=:id",
+      "state": "Approval result; independent Admin decision required",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 36,
+      "route": "/workspace",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 37,
+      "route": "/workspace/hub",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 38,
+      "route": "/workspace/hub/incidents",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 39,
+      "route": "/workspace/hub/incidents/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 40,
+      "route": "/workspace/hub/systems",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 41,
+      "route": "/workspace/hub/systems/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 42,
+      "route": "/workspace/hub/observability",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 43,
+      "route": "/workspace/hub/observability/traces/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 44,
+      "route": "/workspace/hub/code-studio",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 45,
+      "route": "/workspace/hub/code-studio/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 46,
+      "route": "/workspace/hub/code-studio/:id/review",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 47,
+      "route": "/workspace/hub/code-studio/:id/preview",
+      "state": "Verified provider preview or explicit unavailable state",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 48,
+      "route": "/workspace/hub/code-studio/:id/ready",
+      "state": "Delivery request; no production execution",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 49,
+      "route": "/workspace/hub/deployments",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 50,
+      "route": "/workspace/hub/deployments/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 51,
+      "route": "/workspace/hub/releases",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 52,
+      "route": "/workspace/hub/releases/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 53,
+      "route": "/workspace/hub/environments",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 54,
+      "route": "/workspace/hub/environments/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 55,
+      "route": "/workspace/office",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 56,
+      "route": "/workspace/office/docs",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 57,
+      "route": "/workspace/office/docs",
+      "state": "File actions menu",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 58,
+      "route": "/workspace/office/docs",
+      "state": "Create file choice",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 59,
+      "route": "/workspace/office/docs/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 60,
+      "route": "/workspace/office/docs/:id",
+      "state": "Version history panel",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 61,
+      "route": "/workspace/office/sheets",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 62,
+      "route": "/workspace/office/sheets/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 63,
+      "route": "/workspace/office/presentations",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 64,
+      "route": "/workspace/office/presentations/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 65,
+      "route": "/workspace/office/transfers",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 66,
+      "route": "/workspace/media",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 67,
+      "route": "/workspace/media/library",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 68,
+      "route": "/workspace/media/library/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 69,
+      "route": "/workspace/media/library/:id/usage",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 70,
+      "route": "/workspace/media/library/:id/versions",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 71,
+      "route": "/workspace/media/library",
+      "state": "Universal plus menu",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 72,
+      "route": "/workspace/media/library/:id",
+      "state": "Replace asset dialog",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 73,
+      "route": "/workspace/media/library",
+      "state": "Ask Kora modal",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 74,
+      "route": "/workspace/media/library",
+      "state": "Kora chat panel",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 75,
+      "route": "/workspace/media/library",
+      "state": "Add media dialog",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 76,
+      "route": "/workspace/media/upload",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 77,
+      "route": "/workspace/media/collections",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 78,
+      "route": "/workspace/media/collections/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 79,
+      "route": "/workspace/media/collections",
+      "state": "Create collection dialog",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 80,
+      "route": "/workspace/media/collections/:id",
+      "state": "Sharing dialog",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 81,
+      "route": "/workspace/media/brand-assets",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 82,
+      "route": "/workspace/media/brand-assets/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 83,
+      "route": "/workspace/media/brand-assets/:id/logos",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 84,
+      "route": "/workspace/media/brand-assets/:id/colors",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 85,
+      "route": "/workspace/media/brand-assets/:id/typography",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 86,
+      "route": "/workspace/media/brand-assets/:id/voice",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 87,
+      "route": "/workspace/media/storage",
+      "state": "Storage Overview tab",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 88,
+      "route": "/workspace/media/storage",
+      "state": "Storage Management tab",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 89,
+      "route": "/workspace/media/storage",
+      "state": "Storage Duplicates tab",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 90,
+      "route": "/team",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 91,
+      "route": "/team/preferences",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 92,
+      "route": "/team/tasks",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 93,
+      "route": "/team/tasks/team",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 94,
+      "route": "/team/tasks/day/:memberId/:date",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 95,
+      "route": "/team/tasks/new",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 96,
+      "route": "/team/developers",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 97,
+      "route": "/team/developers/:id?tab=overview",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 98,
+      "route": "/team/developers/:id?tab=tasks",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 99,
+      "route": "/team/developers/:id?tab=services",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 100,
+      "route": "/team/developers/:id?tab=performance",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 101,
+      "route": "/team/developers/:id?tab=access",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 102,
+      "route": "/team/task-assignments",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 103,
+      "route": "/team/projects",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 104,
+      "route": "/team/services",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 105,
+      "route": "/team/services/:id",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 106,
+      "route": "/team/services/new",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 107,
+      "route": "/team/performance",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 108,
+      "route": "/team/access",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 109,
+      "route": "/settings",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 110,
+      "route": "/settings/profile",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 111,
+      "route": "/settings/security",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 112,
+      "route": "/settings/notifications",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 113,
+      "route": "/settings/preferences",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 114,
+      "route": "/settings/privacy",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    },
+    {
+      "page": 115,
+      "route": "/settings/accessibility",
+      "state": "default",
+      "referenceReviewed": true,
+      "implementation": "route and interactive state wired",
+      "pixelParityVerified": false
+    }
+  ]
+}
