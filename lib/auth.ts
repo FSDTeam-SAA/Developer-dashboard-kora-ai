@@ -63,6 +63,9 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
             throw new DashboardCredentialsError(mapAuthErrorCode(data?.message));
 
           // The Developer workspace is only for active Developer / Developer Team Lead memberships.
+          // Invited staff still on a temporary password must activate (choose their own password) first.
+          if (data.data.mustChangePassword === true) throw new DashboardCredentialsError("activation_required");
+
           const contextResponse = await fetch(`${API}/dev-experience/context`, {
             headers: { Authorization: `Bearer ${data.data.accessToken}` },
             cache: "no-store",
