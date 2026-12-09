@@ -190,7 +190,7 @@ function ChatPanel({ onClose, initial, page }: { onClose: () => void; initial: C
       <div className="nv-chat-body" ref={body}>
         <div className="nv-chat-bubble">
           <b>{greeting()}, {firstName(session?.user?.name)}.</b>
-          Ask about your queue, cases, callbacks or this page. Kora separates evidence from inference and asks before anything changes.
+          Ask about your Services, Incidents, changes or this page. Kora separates evidence from inference and asks before anything changes.
         </div>
         {(conv?.messages || []).map((m, i) => (
           <div key={m._id || i} className={`nv-chat-bubble ${m.role === "user" ? "user" : ""}`}>

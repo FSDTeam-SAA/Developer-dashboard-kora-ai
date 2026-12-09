@@ -80,7 +80,7 @@ function Bar({ value, tone = "" }: { value: number; tone?: string }) {
 }
 function RoleChip() {
   const ctx = useSupport<SupportContext>("/context");
-  return <span className="sl-role">{ctx.data?.teamLead ? "Developer Team Lead" : "Developer"} · Platform Engineering</span>;
+  return <span className="sl-role">{ctx.data?.teamLead ? "Developer Team Lead" : "Developer"}{ctx.data?.title ? ` · ${ctx.data.title}` : ""}</span>;
 }
 function Overview() {
   const { courses, list, certificates, byCourse } = useLearnData();
@@ -235,7 +235,7 @@ function KnowledgeView() {
               </section>
               <section className="sl-card">
                 <h3>For your role</h3>
-                <p className="sl-sub">Developer · Platform Engineering</p>
+                <p className="sl-sub">Published internal guidance</p>
                 <b className="sl-count">{all.length}</b>
                 <p className="sl-sub">visible knowledge items</p>
                 <Bar value={all.length ? 92 : 0} tone="green" />

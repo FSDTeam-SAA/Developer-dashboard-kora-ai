@@ -184,7 +184,7 @@ export function DeveloperShell({ children }: { children: ReactNode }) {
         </div>
 
         <Modal open={search} onClose={() => setSearch(false)} title="Search your work" description="Find services, incidents and engineering tasks within your assigned scope.">
-          <SearchBox value={term} onChange={setTerm} placeholder="Search cases, customers or tasks..." />
+          <SearchBox value={term} onChange={setTerm} placeholder="Search services, incidents or tasks..." />
           <div className="nv-search-results">
             {term.trim().length < 2 ? (
               <p className="nv-caption">Type at least two characters.</p>

@@ -523,7 +523,7 @@ export function SettingsPage({
                 [
                   "Data & Privacy",
                   "Understand data categories and request eligible changes.",
-                  "privacy",
+                  "data-privacy",
                   Shield,
                 ],
                 [
@@ -774,15 +774,15 @@ export function SettingsPage({
             </Card>
             <Card title="Protected records">
               <p className="nv-caption">
-                Personal memory settings do not change Leads, Organizations,
-                offers, contracts, commission evidence, shared messages or
-                required learning history.
+                Personal memory never stores code, Logs, secrets, customer data
+                or Incident truth, and these settings never change repositories,
+                Services, Incidents, Deployments or required learning history.
               </p>
               <DetailRows
                 rows={[
                   ["Assistant conversations", "Private"],
                   ["Brain entries", "Reviewable by you"],
-                  ["Case records", "Canonical owners"],
+                  ["Engineering records", "Canonical owners"],
                   ["Kora actions", "Preview & explicit execution"],
                 ]}
               />
@@ -797,8 +797,8 @@ export function SettingsPage({
                     ["Profile", "Work identity and account preferences"],
                     ["Personal context", "Private chats and Brain entries"],
                     [
-                      "Case history",
-                      "Shared records with accountable owners",
+                      "Engineering records",
+                      "Commits, reviews, Deployments, Incidents and audit stay with their owners and cannot be deleted here",
                     ],
                     ["Learning", "Required progress and certificates"],
                     ["Security", "Protected sign-in and audit evidence"],

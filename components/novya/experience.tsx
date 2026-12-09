@@ -37,7 +37,7 @@ export default function DeveloperExperience() {
   if (root === "workspace" && section === "media") return <MediaPage section={id} id={more[0]} detailTab={more[1]} />;
   if (root === "app") return <div className="sa-page"><h1>NOVYA Go</h1><p className="nv-caption">Your personal companion for schedule, inbox, tasks, time and learning.</p><div className="sa-panel"><h2>Stay connected to your engineering day</h2><p>Use your invited work account. Mobile access follows your assigned role and device policy.</p><p>Contact your administrator for your organization’s approved app distribution link.</p><Button href="/settings/security">Account &amp; Security</Button></div></div>;
   if (root === "settings") {
-    const map: Record<string, [string, boolean]> = { profile: ["", true], security: ["security", true], privacy: ["sessions", true], accessibility: ["accessibility", true], notifications: ["notifications", false], preferences: ["preferences", false], kora: ["kora", false] };
+    const map: Record<string, [string, boolean]> = { profile: ["", true], security: ["security", true], privacy: ["sessions", true], accessibility: ["accessibility", true], notifications: ["notifications", false], preferences: ["preferences", false], connections: ["connections", false], kora: ["kora", false], "data-privacy": ["privacy", false] };
     const [sec, account] = map[section || ""] || ["", false];
     return <SettingsPage section={sec} account={account} />;
   }

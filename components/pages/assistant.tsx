@@ -123,7 +123,7 @@ function AssistantHome() {
           </button>
         ))}
       </div>
-      <small>Kora can work with assigned conversations, cases, customer records, tasks and internal knowledge.</small>
+      <small>Kora can work with your assigned Services, Incidents, changes, tasks and internal knowledge.</small>
     </div>
   );
 }
@@ -819,7 +819,7 @@ function AddKnowledge({ open, onClose, mode }: { open: boolean; onClose: () => v
           </select>
         </label>
         {tab !== "document" && <Field label="Title" name="title" required={tab === "write"} placeholder="Preferred escalation and handover style" />}
-        {tab === "write" && <Field label="What should Kora know?" name="content" type="textarea" required placeholder="For complex customer cases, Lena prefers…" />}
+        {tab === "write" && <Field label="What should Kora know?" name="content" type="textarea" required placeholder="For code reviews, I prefer small diffs with tests first…" />}
         {tab === "url" && <Field label="Source URL" name="url" required placeholder="https://…" />}
         {tab === "document" && (
           <div className="nv-upload-zone" onClick={() => file.current?.click()}>

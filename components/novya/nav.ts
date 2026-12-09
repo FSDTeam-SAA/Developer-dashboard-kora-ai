@@ -2,7 +2,7 @@
 import type { LucideIcon } from "lucide-react";
 import {
   Accessibility, BookOpen, Brain, Calendar, CheckSquare, ClipboardList, FileText, Folder,
-  FolderKanban, Gauge, GraduationCap, HardDrive, History, Image, Inbox, Layers, LayoutGrid, LifeBuoy,
+  FolderKanban, Gauge, Globe, GraduationCap, HardDrive, History, Image, Inbox, Layers, LayoutGrid, LifeBuoy,
   ListChecks, Package, Presentation, Search, Settings, Shield, ShieldCheck, Sheet, SlidersHorizontal,
   Sparkles, TrendingUp, Upload, UserRound, Users, Workflow, Zap, Bell, Siren,
 } from "lucide-react";
@@ -151,13 +151,13 @@ export const areas: NavArea[] = [
     match: under("/settings"),
     back: [{ href: "/dashboard", label: "Back to Dashboard" }],
     items: [
+      // PDF 05 §50: personal Settings only. Profile, security, sessions and accessibility stay behind the avatar (accountMenu).
       { href: "/settings", label: "Overview", icon: LayoutGrid, title: "Developer Settings" },
-      { href: "/settings/profile", label: "Profile", icon: UserRound, title: "Developer Settings" },
-      { href: "/settings/security", label: "Account & Security", icon: Shield, title: "Developer Settings" },
-      { href: "/settings/notifications", label: "Notifications", icon: Bell, title: "Developer Settings" },
       { href: "/settings/preferences", label: "Work Preferences", icon: SlidersHorizontal, title: "Developer Settings" },
-      { href: "/settings/privacy", label: "Privacy & Sessions", icon: ShieldCheck, title: "Developer Settings" },
-      { href: "/settings/accessibility", label: "App & Accessibility", icon: Accessibility, title: "Developer Settings" },
+      { href: "/settings/notifications", label: "Notifications", icon: Bell, title: "Developer Settings" },
+      { href: "/settings/connections", label: "Connected Accounts", icon: Globe, title: "Developer Settings" },
+      { href: "/settings/kora", label: "Kora & Brain", icon: Brain, title: "Developer Settings" },
+      { href: "/settings/data-privacy", label: "Data & Privacy", icon: Shield, title: "Developer Settings" },
     ],
   },
 ];
