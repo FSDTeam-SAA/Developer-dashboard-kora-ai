@@ -1,4 +1,5 @@
 "use client";
+import { FitList, useTopbarHeading, FilterMenu } from "@/components/novya/fit";
 // Developer Learn — design p10–p18 (Overview, Knowledge, Courses, Player, Quiz, Completion, My Progress, Help Center).
 import { useKora } from "@/components/novya/kora";
 import { Markdown } from "@/components/novya/markdown";
@@ -56,6 +57,8 @@ function useEnroll() {
 
 /* ---------------- layout bits ---------------- */
 function Hero({ title, description, eyebrow = "Learn", right, back }: { title: ReactNode; description: string; eyebrow?: string; right?: ReactNode; back?: ReactNode }) {
+  const moved = useTopbarHeading({ title, actions: right, backNode: back });
+  if (moved) return moved;
   return (
     <div className="sl-hero">
       <div>
@@ -144,21 +147,21 @@ function Overview() {
           <section className="sl-card">
             <h3>Knowledge updates</h3>
             <p className="sl-sub">Official guidance updated for your role</p>
-            <div className="sl-list">
-              {asArray<Article>(knowledge.data).slice(0, 3).map((a, i) => (
+            <FitList className="sl-list" noun="articles">
+              {asArray<Article>(knowledge.data).map((a, i) => (
                 <Link key={a._id} href={`/learn/knowledge/${a._id}`} className="sl-row">
                   <span><b>{a.title}</b><small>Updated {date(a.updatedAt || a.publishedAt)} · {a.category}</small></span>
                   <Pill>{["New", "Updated", "Verified"][i] || "Verified"}</Pill>
                 </Link>
               ))}
               {!asArray(knowledge.data).length && <p className="nv-caption">No published knowledge yet.</p>}
-            </div>
+            </FitList>
             <Link className="sl-more" href="/learn/knowledge">View all knowledge <ArrowRight size={12} /></Link>
           </section>
           <section className="sl-card">
             <h3>Recommended for you</h3>
             <p className="sl-sub">Based on your role and current goals</p>
-            <div className="sl-list">
+            <FitList className="sl-list" noun="courses">
               {recommended.map((c) => {
                 const a = byCourse.get(c._id);
                 return (
@@ -168,7 +171,7 @@ function Overview() {
                   </Link>
                 );
               })}
-            </div>
+            </FitList>
             <Link className="sl-more" href="/learn/courses">Browse all courses <ArrowRight size={12} /></Link>
           </section>
         </div>
@@ -195,19 +198,17 @@ function KnowledgeView() {
       <Hero title="Knowledge" description="Official NOVYA knowledge for every employee, filtered to your role." />
       <div className="sl-toolbar">
         <label className="sl-search"><Search size={13} /><input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search policies, products, processes or answers" /></label>
-        {["All", "Engineering", "Security & Compliance", "Architecture & Services"].map((c) => (
-          <button key={c} className={`sl-filter ${cat === c ? "on" : ""}`} onClick={() => setCat(c)}>{c === "Products & Plans" ? "Product" : c}</button>
-        ))}
+        <FilterMenu label="Category" value={cat} onChange={setCat} options={["All", "Engineering", "Security & Compliance", "Architecture & Services"].map((c) => [c, c === "Products & Plans" ? "Product" : c] as [string, string])} />
       </div>
       <DataState pending={k.isPending} error={k.error} retry={() => k.refetch()}>
         {q || cat !== "All" ? (
           <div className="sl-list">
-            {list.map((a) => (
+            <FitList noun="items">{list.map((a) => (
               <Link key={a._id} href={`/learn/knowledge/${a._id}`} className="sl-row">
                 <span><b>{a.title}</b><small>{a.category} · {a.summary}</small></span>
                 <ArrowRight size={13} />
               </Link>
-            ))}
+            ))}</FitList>
             {!list.length && <Empty title="No matching knowledge" description="Try another term." />}
           </div>
         ) : (
@@ -241,11 +242,11 @@ function KnowledgeView() {
                 <Bar value={all.length ? 92 : 0} tone="green" />
                 <p className="sl-sub green">{all.length ? "92% reviewed and current" : "—"}</p>
                 <div className="sl-eyebrow" style={{ marginTop: 16 }}>Popular topics</div>
-                <div className="sl-list compact">
+                <FitList className="sl-list compact" noun="topics">
                   {["Billing & plans", "Case escalation", "Case handover", "SLA rules"].map((t) => (
                     <button key={t} className="sl-row" onClick={() => setQ(t.split(" ")[0])}><span><b>{t}</b></span><ArrowRight size={11} /></button>
                   ))}
-                </div>
+                </FitList>
               </section>
             </div>
           </>
@@ -336,7 +337,7 @@ function CoursesView() {
     list.length > 0 && (
       <>
         <div className="sl-section-head"><h3>{title}</h3>{extra}</div>
-        <div className="sl-grid-2 tight">{list.map((c) => <CourseCard key={c._id} c={c} a={byCourse.get(c._id)} onOpen={() => router.push(`/learn/courses/${c._id}`)} />)}</div>
+        <FitList className="sl-grid-2 tight" noun="courses">{list.map((c) => <CourseCard key={c._id} c={c} a={byCourse.get(c._id)} onOpen={() => router.push(`/learn/courses/${c._id}`)} />)}</FitList>
       </>
     );
   return (
@@ -344,7 +345,7 @@ function CoursesView() {
       <Hero title="Courses" description="Required, recommended and optional learning for your role." />
       <div className="sl-toolbar">
         <label className="sl-search"><Search size={13} /><input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search courses, topics or skills" /></label>
-        {["All", "Required", "In progress", "Completed"].map((x) => <button key={x} className={`sl-filter ${f === x ? "on" : ""}`} onClick={() => setF(x)}>{x}</button>)}
+        <FilterMenu value={f} onChange={setF} options={(["All", "Required", "In progress", "Completed"] as const).map((x) => [x, x] as [string, string])} />
       </div>
       <DataState pending={courses.isPending} error={courses.error} retry={() => courses.refetch()}>
         {(f === "All" || f === "Required") && section("Required for you", required, <span className="sl-sub amber">{required.filter((c) => isSoon(byCourse.get(c._id)?.dueAt)).length} course due soon</span>)}
@@ -659,12 +660,12 @@ function ProgressView() {
         <section className="sl-card">
           <h3>Current learning</h3>
           <div className="sl-list">
-            {active.map((a) => (
+            <FitList noun="items">{active.map((a) => (
               <Link key={a._id} href={`/learn/courses/${a.course_id._id}`} className="sl-row sl-progress-row">
                 <span><b>{a.course_id.title}</b><small>{a.dueAt ? `Due ${due(a.dueAt)}` : category(a.course_id)}</small></span>
                 <span className="sl-progress-cell"><em className={a.required ? "amber" : ""}>{pct(a)}%</em><Bar value={pct(a)} tone={a.required ? "amber" : ""} /></span>
               </Link>
-            ))}
+            ))}</FitList>
             {!active.length && <p className="nv-caption">Nothing in progress.</p>}
           </div>
         </section>
@@ -679,18 +680,18 @@ function ProgressView() {
         <section className="sl-card">
           <h3>Recent completions</h3>
           <div className="sl-list">
-            {done.map((a) => (
+            <FitList noun="courses">{done.map((a) => (
               <div key={a._id} className="sl-row"><span><b>{a.course_id.title}</b></span><small>{date(a.completedAt)}</small><Pill tone={a.certificate_id ? "green" : ""}>{a.certificate_id ? "Certificate" : "Completed"}</Pill></div>
-            ))}
+            ))}</FitList>
             {!done.length && <p className="nv-caption">No completed courses yet.</p>}
           </div>
         </section>
         <section className="sl-card">
           <div className="sl-card-row"><h3>Certificates</h3><span className="sl-sub green">{certs.filter((c) => c.state === "valid").length} active</span></div>
           <div className="sl-list">
-            {certs.map((c) => (
+            <FitList noun="certificates">{certs.map((c) => (
               <div key={c._id} className="sl-row"><Check size={12} /><span><b>{courseTitle(c.courseKey)}</b><small>{c.expiresAt ? `Valid to ${new Date(c.expiresAt).toLocaleDateString("en-US", { month: "short", year: "numeric" })}` : "No expiry"}</small></span><Pill tone={c.state === "valid" ? "green" : "amber"}>{label(c.state)}</Pill></div>
-            ))}
+            ))}</FitList>
             {!certs.length && <p className="nv-caption">No certificates yet.</p>}
           </div>
         </section>
