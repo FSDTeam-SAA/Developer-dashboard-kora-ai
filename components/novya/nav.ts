@@ -81,6 +81,7 @@ export const areas: NavArea[] = [
     items: [
       { href: "/workspace/hub", label: "Overview", icon: LayoutGrid, title: "Developer Hub" },
       { href: "/workspace/hub/incidents", label: "Incidents", icon: Siren },
+      { href: "/workspace/hub/escalations", label: "Escalations", icon: LifeBuoy },
       { href: "/workspace/hub/systems", label: "Systems & Services", icon: Layers },
       { href: "/workspace/hub/observability", label: "Observability", icon: Gauge },
       { href: "/workspace/hub/code-studio", label: "Code Studio", icon: FileText },
